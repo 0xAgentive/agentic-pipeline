@@ -292,4 +292,4 @@ agentic-pipeline/
 
 - **License**: MIT License (see [LICENSE](LICENSE)).
 - **Standard**: Agentic Pipeline Specification `v1.2.27`.
-- **Maintained by**: Google Antigravity & Agentic Engineering Community.
+- **Maintained by**: [0xAgentive](https://github.com/0xAgentive).

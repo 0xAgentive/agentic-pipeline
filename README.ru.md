@@ -292,4 +292,4 @@ agentic-pipeline/
 
 - **Лицензия**: MIT License (см. [LICENSE](LICENSE)).
 - **Стандарт экосистемы**: Agentic Pipeline Specification `v1.2.27`.
-- **Поддержка**: Google Antigravity & Agentic Engineering Community.
+- **Поддержка**: [0xAgentive](https://github.com/0xAgentive).
